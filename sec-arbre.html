@@ -491,6 +491,7 @@ $\Box$
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-arbre.html#subsec-arbreCouvrant" class="internal"><span class="codenumber">7.4.2</span> <span class="title">Arbre couvrant</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-arbre.html#subsec-arborescence" class="internal"><span class="codenumber">7.4.3</span> <span class="title">Arborescence</span></a></div></li>
 <li class="toc-item toc-reading-questions"><div class="toc-title-box"><a href="sec-arbre.html#rq-arbre" class="internal"><span class="codenumber">7.4.4</span> <span class="title">Questions de compréhension de la lecture</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-arbre.html#exo-arbre" class="internal"><span class="codenumber">7.4.5</span> <span class="title">Exercices</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-conclusion"><div class="toc-title-box"><a href="concl-theorieGraphe.html" class="internal"><span class="title">Conclusion</span></a></div></li>
@@ -531,7 +532,7 @@ G.show(layout='tree',tree_root=0, save_pos=True)
 </script></div>
 <div id="exe-arbre-7" class="ptx-sagecell sagecell-sage"><script type="text/x-sage">G=Graph({0:[1,2,3,4],1:[5,6,7],4:[8,9,10],6:[11,12],9:[13,14],"a":["b","c","d"],"b":["e","f","g"],"e":["h"],"f":["i","j"]})
 print("F")
-G.show(layout='forest', tree_root="a",save_pos=True)
+G.show(layout='forest',save_pos=True)
 </script></div>
 <div class="autopermalink" aria-hidden="true" data-description="Exemple 7.4.2: Une forêt et deux arbres"><a tabindex="-1" href="#exe-arbre" title="Copier le titre et le lien permanent pour Exemple 7.4.2: Une forêt et deux arbres" aria-label="Copier le titre et le lien permanent pour Exemple 7.4.2: Une forêt et deux arbres">🔗</a></div>
 </article>
@@ -745,6 +746,352 @@ G.show()
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Question de compréhension 7.4.4.1"><a tabindex="-1" href="#rq-arbre-2" title="Copier le titre et le lien permanent pour Question de compréhension 7.4.4.1" aria-label="Copier le titre et le lien permanent pour Question de compréhension 7.4.4.1">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Questions de compréhension de la lecture 7.4.4"><a tabindex="-1" href="#rq-arbre" title="Copier le titre et le lien permanent pour Questions de compréhension de la lecture 7.4.4" aria-label="Copier le titre et le lien permanent pour Questions de compréhension de la lecture 7.4.4">🔗</a></div>
+</section>
+<section class="exercises" id="exo-arbre">
+<h2 class="heading hide-type">
+<span class="type">Exercices</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">7.4.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Exercices</span>
+</h2>
+<article class="subexercises" id="exo-arbre-2"><h3 class="heading"><span class="title">À faire en classe</span></h3>
+<div class="introduction" id="exo-arbre-2-2">
+<div class="para" id="exo-arbre-2-2-1">Ces exercices sont faits pour travailler en classe. Ils servent à approfondir les notions de la section et à atteindre les objectifs d’apprentissage plus avancés.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbre-2-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+</div>
+<article class="exercise exercise-like" id="exo-arbreOuNon"><h4 class="heading"><span class="codenumber">1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
+<div class="introduction" id="exo-arbreOuNon-1">
+<div class="para" id="exo-arbreOuNon-1-1">Parmi les graphes ci-dessous, indiquer lesquels sont des arbres.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreOuNon-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="para" id="exo-arbreOuNon-1-2">
+<div id="exo-arbreOuNon-1-2-1" class="ptx-sagecell sagecell-sage"><script type="text/x-sage">G1=Graph([(0, 5), (0, 6), (1, 6), (2, 3), (2, 5), (4, 5)])
+G2=Graph([(0, 2), (0, 4), (1, 3), (2, 4), (3, 4)])
+G3=Graph([(0, 2), (0, 3), (1, 6), (3, 5), (3, 6), (4, 5)])
+G4=Graph([(0, 3), (1, 3), (2, 3)])
+G5=Graph([(0, 1), (0, 3), (1, 3), (1, 4), (2, 4), (3, 4)])
+G6=Graph([(0, 3), (0, 4), (0, 5), (1, 2), (1, 3), (3, 6)])
+G7=Graph([(0, 1), (0, 3), (1, 2), (1, 3), (1, 4), (2, 4)])
+G8=Graph([(0, 2), (0, 3), (0, 4), (1, 4), (2, 4), (2, 5), (4, 5)])
+G9=Graph([(0, 1), (0, 2), (0, 3), (0, 4), (1, 4), (2, 4), (3, 4)])
+G10=Graph([(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (1, 3), (1, 5), (2, 3), (2, 4), (2, 5), (3, 4), (3, 5), (4, 5)])
+G11=Graph([(0, 1), (1, 2), (1, 3), (1, 4), (2, 3), (2, 4), (2, 5), (3, 5)])
+G12=Graph([(0, 3), (1, 2), (1, 3), (3, 4)])
+G13=Graph([(0, 2), (0, 6), (1, 3), (3, 4), (3, 5), (5, 6)])
+G14=Graph([(0, 1), (0, 2), (0, 3), (1, 3)])
+G1.show(save_pos=True,title="G1")
+G2.show(save_pos=True,title="G2")
+G3.show(save_pos=True,title="G3")
+G4.show(save_pos=True,title="G4")
+G5.show(save_pos=True,title="G5")
+G6.show(save_pos=True,title="G6")
+G7.show(save_pos=True,title="G7")
+G8.show(save_pos=True,title="G8")
+G9.show(save_pos=True,title="G9")
+G10.show(save_pos=True,title="G10")
+G11.show(save_pos=True,title="G11")
+G12.show(save_pos=True,title="G12")
+G13.show(save_pos=True,title="G13")
+G14.show(save_pos=True,title="G14")
+</script></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreOuNon-1-2" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+</div>
+<details id="exo-arbreOuNon-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Réponse</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="exo-arbreOuNon-2-1">Les graphes <span class="process-math">\(G_1, G_3,G_4,G_6,G_{12},G_{13}\)</span> sont des arbres.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreOuNon-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Réponse 7.4.5.1.1"><a tabindex="-1" href="#exo-arbreOuNon-2" title="Copier le titre et le lien permanent pour Réponse 7.4.5.1.1" aria-label="Copier le titre et le lien permanent pour Réponse 7.4.5.1.1">🔗</a></div>
+</div></details><div class="autopermalink" aria-hidden="true" data-description="Exercice 7.4.5.1"><a tabindex="-1" href="#exo-arbreOuNon" title="Copier le titre et le lien permanent pour Exercice 7.4.5.1" aria-label="Copier le titre et le lien permanent pour Exercice 7.4.5.1">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exo-arbreCouvrant"><h4 class="heading"><span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
+<div class="introduction" id="exo-arbreCouvrant-1">
+<div class="para" id="exo-arbreCouvrant-1-1">Parmi les graphes de l’exercice <a href="sec-arbre.html#exo-arbreOuNon" class="xref" data-knowl="./knowl/xref/exo-arbreOuNon.html" data-reveal-label="Dévoiler" data-close-label="Fermer" title="Exercice 7.4.5.1">7.4.5.1</a> qui ne sont pas des arbres, trouver un arbre couvrant pour chacun d’entre eux.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreCouvrant-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+</div>
+<details id="exo-arbreCouvrant-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Réponse</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="exo-arbreCouvrant-2-1">Voici<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreCouvrant-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<span class="process-math">\(G_2, G_5,G_7,G_8,G_9,G_{10},G_{11}, G_{14}\text{.}\)</span>
+<div class="para" id="exo-arbreCouvrant-2-3">
+<div id="exo-arbreCouvrant-2-3-1" class="ptx-sagecell sagecell-sage"><script type="text/x-sage">TC2=Graph([(1, 3,), (2, 0, ), (3, 4, ), (4, 0, )])
+TC5=Graph([(1, 0, ), (2, 4, ), (3, 0, ), (4, 1, )])
+TC7=Graph([(1, 0, ), (2, 1, ), (3, 0, ), (4, 1, )])
+TC8=Graph([(1, 4, ), (2, 0, ), (3, 0, ), (4, 0, ), (5, 2, )])
+TC9=Graph([(1, 0, ), (2, 0, ), (3, 0, ), (4, 0, )])
+TC10=Graph([(1, 0,), (2, 0, ), (3, 0, ), (4, 0, ), (5, 0, )])
+TC11=Graph([(1, 0, ), (2, 1, ), (3, 1, ), (4, 1, ), (5, 2, )])
+TC14=Graph([(1, 0, ), (2, 0, ), (3, 0, )])
+TC2.show(save_pos=True,title="TC2")
+TC5.show(save_pos=True,title="TC5")
+TC7.show(save_pos=True,title="TC7")
+TC8.show(save_pos=True,title="TC8")
+TC9.show(save_pos=True,title="TC9")
+TC10.show(save_pos=True,title="TC10")
+TC11.show(save_pos=True,title="TC11")
+TC14.show(save_pos=True,title="TC14")
+</script></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreCouvrant-2-3" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Réponse 7.4.5.2.1"><a tabindex="-1" href="#exo-arbreCouvrant-2" title="Copier le titre et le lien permanent pour Réponse 7.4.5.2.1" aria-label="Copier le titre et le lien permanent pour Réponse 7.4.5.2.1">🔗</a></div>
+</div></details><div class="autopermalink" aria-hidden="true" data-description="Exercice 7.4.5.2"><a tabindex="-1" href="#exo-arbreCouvrant" title="Copier le titre et le lien permanent pour Exercice 7.4.5.2" aria-label="Copier le titre et le lien permanent pour Exercice 7.4.5.2">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exo-arborescence"><h4 class="heading"><span class="codenumber">3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
+<div class="introduction" id="exo-arborescence-1">
+<div class="para" id="exo-arborescence-1-1">On considère l’arborescence <span class="process-math">\(T_1\)</span> affiché ci-dessous dont la racine est le sommet <span class="process-math">\(0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="para" id="exo-arborescence-1-2">
+<div id="exo-arborescence-1-2-1" class="ptx-sagecell sagecell-sage"><script type="text/x-sage">T1=Graph([(0, 5), (1, 11), (1, 13), (2, 3), (2, 6), (4, 15), (5, 6), (5, 8), (6, 16), (7, 11), (7, 15), (8, 17), (9, 16), (10, 18), (12, 17), (13, 17), (14, 15), (17, 19), (18, 19)])
+T1.show(layout='tree',tree_root=0, save_pos=True,title="T1")
+</script></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence-1-2" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="exo-arborescence-2"><h5 class="heading"><span class="codenumber">(a)</span></h5>
+<div class="para" id="exo-arborescence-2-1-1">Indiquer quels sommets sont des feuilles et quels sommets sont internes.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence-2-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="exo-arborescence-2-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Réponse</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="exo-arborescence-2-2-1">Les sommets <span class="process-math">\(14, 4, 10, 3, 9,12 \)</span> sont les feuilles de <span class="process-math">\(T_1\text{.}\)</span> Tous les autres sommets sont des sommets internes.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence-2-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Réponse 7.4.5.3.a.1"><a tabindex="-1" href="#exo-arborescence-2-2" title="Copier le titre et le lien permanent pour Réponse 7.4.5.3.a.1" aria-label="Copier le titre et le lien permanent pour Réponse 7.4.5.3.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Tâche 7.4.5.3.a"><a tabindex="-1" href="#exo-arborescence-2" title="Copier le titre et le lien permanent pour Tâche 7.4.5.3.a" aria-label="Copier le titre et le lien permanent pour Tâche 7.4.5.3.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exo-arborescence-3"><h5 class="heading"><span class="codenumber">(b)</span></h5>
+<div class="para" id="exo-arborescence-3-1-1">Indiquer quels sommets sont des ancêtres du sommet <span class="process-math">\(1\text{.}\)</span> Indiquer également quels sommets sont ses descendants.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence-3-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="exo-arborescence-3-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Réponse</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="exo-arborescence-3-2-1">Les sommets <span class="process-math">\(0, 5, 8, 17, 13\)</span> sont les ancêtres de <span class="process-math">\(1\text{.}\)</span> Les sommets <span class="process-math">\(11, 7, 15, 14, 4\)</span> sont ses descendants.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence-3-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Réponse 7.4.5.3.b.1"><a tabindex="-1" href="#exo-arborescence-3-2" title="Copier le titre et le lien permanent pour Réponse 7.4.5.3.b.1" aria-label="Copier le titre et le lien permanent pour Réponse 7.4.5.3.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Tâche 7.4.5.3.b"><a tabindex="-1" href="#exo-arborescence-3" title="Copier le titre et le lien permanent pour Tâche 7.4.5.3.b" aria-label="Copier le titre et le lien permanent pour Tâche 7.4.5.3.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exo-arborescence-4"><h5 class="heading"><span class="codenumber">(c)</span></h5>
+<div class="para" id="exo-arborescence-4-1-1">Déterminer la hauteur de <span class="process-math">\(T_1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence-4-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="exo-arborescence-4-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Réponse</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="exo-arborescence-4-2-1">La hauteur de <span class="process-math">\(T_1\)</span> est <span class="process-math">\(9\text{.}\)</span> En effet, <span class="process-math">\(9\)</span> est le plus grand niveau de <span class="process-math">\(T_1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence-4-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Réponse 7.4.5.3.c.1"><a tabindex="-1" href="#exo-arborescence-4-2" title="Copier le titre et le lien permanent pour Réponse 7.4.5.3.c.1" aria-label="Copier le titre et le lien permanent pour Réponse 7.4.5.3.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Tâche 7.4.5.3.c"><a tabindex="-1" href="#exo-arborescence-4" title="Copier le titre et le lien permanent pour Tâche 7.4.5.3.c" aria-label="Copier le titre et le lien permanent pour Tâche 7.4.5.3.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exo-arborescence-5"><h5 class="heading"><span class="codenumber">(d)</span></h5>
+<div class="para" id="exo-arborescence-5-1-1">Le sommet <span class="process-math">\(17\)</span> est le parent de quels sommets?<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence-5-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="exo-arborescence-5-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Réponse</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="exo-arborescence-5-2-1">Le sommet <span class="process-math">\(17\)</span> est le parent des sommets <span class="process-math">\(13, 12, 19\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence-5-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Réponse 7.4.5.3.d.1"><a tabindex="-1" href="#exo-arborescence-5-2" title="Copier le titre et le lien permanent pour Réponse 7.4.5.3.d.1" aria-label="Copier le titre et le lien permanent pour Réponse 7.4.5.3.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Tâche 7.4.5.3.d"><a tabindex="-1" href="#exo-arborescence-5" title="Copier le titre et le lien permanent pour Tâche 7.4.5.3.d" aria-label="Copier le titre et le lien permanent pour Tâche 7.4.5.3.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercice 7.4.5.3"><a tabindex="-1" href="#exo-arborescence" title="Copier le titre et le lien permanent pour Exercice 7.4.5.3" aria-label="Copier le titre et le lien permanent pour Exercice 7.4.5.3">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exo-arborescence2"><h4 class="heading"><span class="codenumber">4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
+<div class="introduction" id="exo-arborescence2-1">
+<div class="para" id="exo-arborescence2-1-1">On considère l’arborescence <span class="process-math">\(T_2\)</span> affiché ci-dessous dont la racine est le sommet <span class="process-math">\(0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence2-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="para" id="exo-arborescence2-1-2">
+<div id="exo-arborescence2-1-2-1" class="ptx-sagecell sagecell-sage"><script type="text/x-sage">T2=Graph([(0, 1), (0, 14), (1, 17), (1, 10), (1, 13), (2, 17), (2, 8), (3, 7), (3, 12), (4, 16), (5, 15), (6, 7), (7, 19), (7, 10), (9, 17), (11, 14), (14, 18), (15, 16), (15, 17)])
+T2.show(layout='tree',tree_root=0, save_pos=True,title="T2")
+</script></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence2-1-2" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="exo-arborescence2-2"><h5 class="heading"><span class="codenumber">(a)</span></h5>
+<div class="para" id="exo-arborescence2-2-1-1">Indiquer quels sommets sont des feuilles et quels sommets sont internes.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence2-2-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="exo-arborescence2-2-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Réponse</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="exo-arborescence2-2-2-1">Les sommets <span class="process-math">\(11, 18, 13, 6, 19, 12, 5, 4, 9, 8\)</span> sont les feuilles de <span class="process-math">\(T_2\text{.}\)</span> Tous les autres sommets sont des sommets internes.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence2-2-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Réponse 7.4.5.4.a.1"><a tabindex="-1" href="#exo-arborescence2-2-2" title="Copier le titre et le lien permanent pour Réponse 7.4.5.4.a.1" aria-label="Copier le titre et le lien permanent pour Réponse 7.4.5.4.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Tâche 7.4.5.4.a"><a tabindex="-1" href="#exo-arborescence2-2" title="Copier le titre et le lien permanent pour Tâche 7.4.5.4.a" aria-label="Copier le titre et le lien permanent pour Tâche 7.4.5.4.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exo-arborescence2-3"><h5 class="heading"><span class="codenumber">(b)</span></h5>
+<div class="para" id="exo-arborescence2-3-1-1">Indiquer quels sommets sont des ancêtres du sommet <span class="process-math">\(7\text{.}\)</span> Indiquer également quels sommets sont ses descendants.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence2-3-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="exo-arborescence2-3-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Réponse</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="exo-arborescence2-3-2-1">Les sommets <span class="process-math">\(0, 1, 10\)</span> sont les ancêtres de <span class="process-math">\(7\text{.}\)</span> Les sommets <span class="process-math">\(6, 19, 3, 12\)</span> sont ses descendants.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence2-3-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Réponse 7.4.5.4.b.1"><a tabindex="-1" href="#exo-arborescence2-3-2" title="Copier le titre et le lien permanent pour Réponse 7.4.5.4.b.1" aria-label="Copier le titre et le lien permanent pour Réponse 7.4.5.4.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Tâche 7.4.5.4.b"><a tabindex="-1" href="#exo-arborescence2-3" title="Copier le titre et le lien permanent pour Tâche 7.4.5.4.b" aria-label="Copier le titre et le lien permanent pour Tâche 7.4.5.4.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exo-arborescence2-4"><h5 class="heading"><span class="codenumber">(c)</span></h5>
+<div class="para" id="exo-arborescence2-4-1-1">Déterminer la hauteur de <span class="process-math">\(T_2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence2-4-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="exo-arborescence2-4-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Réponse</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="exo-arborescence2-4-2-1">La hauteur de <span class="process-math">\(T_2\)</span> est <span class="process-math">\(5\text{.}\)</span> En effet, <span class="process-math">\(5\)</span> est le plus grand niveau de <span class="process-math">\(T_2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence2-4-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Réponse 7.4.5.4.c.1"><a tabindex="-1" href="#exo-arborescence2-4-2" title="Copier le titre et le lien permanent pour Réponse 7.4.5.4.c.1" aria-label="Copier le titre et le lien permanent pour Réponse 7.4.5.4.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Tâche 7.4.5.4.c"><a tabindex="-1" href="#exo-arborescence2-4" title="Copier le titre et le lien permanent pour Tâche 7.4.5.4.c" aria-label="Copier le titre et le lien permanent pour Tâche 7.4.5.4.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exo-arborescence2-5"><h5 class="heading"><span class="codenumber">(d)</span></h5>
+<div class="para" id="exo-arborescence2-5-1-1">Le sommet <span class="process-math">\(17\)</span> est le parent de quels sommets?<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence2-5-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="exo-arborescence2-5-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Réponse</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="exo-arborescence2-5-2-1">Le sommet <span class="process-math">\(17\)</span> est le parent des sommets <span class="process-math">\(15, 2, 9\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arborescence2-5-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Réponse 7.4.5.4.d.1"><a tabindex="-1" href="#exo-arborescence2-5-2" title="Copier le titre et le lien permanent pour Réponse 7.4.5.4.d.1" aria-label="Copier le titre et le lien permanent pour Réponse 7.4.5.4.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Tâche 7.4.5.4.d"><a tabindex="-1" href="#exo-arborescence2-5" title="Copier le titre et le lien permanent pour Tâche 7.4.5.4.d" aria-label="Copier le titre et le lien permanent pour Tâche 7.4.5.4.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercice 7.4.5.4"><a tabindex="-1" href="#exo-arborescence2" title="Copier le titre et le lien permanent pour Exercice 7.4.5.4" aria-label="Copier le titre et le lien permanent pour Exercice 7.4.5.4">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exo-arbreVsArborescence3"><h4 class="heading"><span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
+<div class="introduction" id="exo-arbreVsArborescence3-1">
+<div class="para" id="exo-arbreVsArborescence3-1-1">On s’intéresse aux arbres et aux arborescences à <span class="process-math">\(3\)</span> sommets.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence3-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="exo-arbreVsArborescence3-2"><h5 class="heading"><span class="codenumber">(a)</span></h5>
+<div class="para" id="exo-arbreVsArborescence3-2-1-1">Déterminer le nombre d’arbres différents à <span class="process-math">\(3\)</span> sommets.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence3-2-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="exo-arbreVsArborescence3-2-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Réponse</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="exo-arbreVsArborescence3-2-2-1">Il y a seulement <span class="process-math">\(1\)</span> arbre à <span class="process-math">\(3\)</span> sommets<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence3-2-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Réponse 7.4.5.5.a.1"><a tabindex="-1" href="#exo-arbreVsArborescence3-2-2" title="Copier le titre et le lien permanent pour Réponse 7.4.5.5.a.1" aria-label="Copier le titre et le lien permanent pour Réponse 7.4.5.5.a.1">🔗</a></div>
+</div></details>
+<details id="exo-arbreVsArborescence3-2-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="exo-arbreVsArborescence3-2-3-1">Le seul arbre à <span class="process-math">\(3\)</span> sommets est l’arbre ci-dessous:<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence3-2-3-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="para" id="exo-arbreVsArborescence3-2-3-2">
+<div id="exo-arbreVsArborescence3-2-3-2-1" class="ptx-sagecell sagecell-sage"><script type="text/x-sage">T1=Graph([(0, 1), (1, 2)])
+T1.show(layout='tree',save_pos=True,title="T1")
+</script></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence3-2-3-2" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 7.4.5.5.a.1"><a tabindex="-1" href="#exo-arbreVsArborescence3-2-3" title="Copier le titre et le lien permanent pour Solution 7.4.5.5.a.1" aria-label="Copier le titre et le lien permanent pour Solution 7.4.5.5.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Tâche 7.4.5.5.a"><a tabindex="-1" href="#exo-arbreVsArborescence3-2" title="Copier le titre et le lien permanent pour Tâche 7.4.5.5.a" aria-label="Copier le titre et le lien permanent pour Tâche 7.4.5.5.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exo-arbreVsArborescence3-3"><h5 class="heading"><span class="codenumber">(b)</span></h5>
+<div class="para" id="exo-arbreVsArborescence3-3-1-1">Déterminer le nombre d’arborescences différents à <span class="process-math">\(3\)</span> sommets.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence3-3-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="exo-arbreVsArborescence3-3-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Réponse</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="exo-arbreVsArborescence3-3-2-1">Il y a <span class="process-math">\(2\)</span> arborescences à <span class="process-math">\(3\)</span> sommets<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence3-3-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Réponse 7.4.5.5.b.1"><a tabindex="-1" href="#exo-arbreVsArborescence3-3-2" title="Copier le titre et le lien permanent pour Réponse 7.4.5.5.b.1" aria-label="Copier le titre et le lien permanent pour Réponse 7.4.5.5.b.1">🔗</a></div>
+</div></details>
+<details id="exo-arbreVsArborescence3-3-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="exo-arbreVsArborescence3-3-3-1">Les arborescences à <span class="process-math">\(3\)</span> sommets sont présentés ci-dessous:<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence3-3-3-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="para" id="exo-arbreVsArborescence3-3-3-2">
+<div id="exo-arbreVsArborescence3-3-3-2-1" class="ptx-sagecell sagecell-sage"><script type="text/x-sage">T1=Graph([(0, 1), (1, 2)])
+T1.show(layout='tree',tree_root=0,save_pos=True,title="TR1")
+T1.show(layout='tree',tree_root=1,save_pos=True,title="TR2")
+</script></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence3-3-3-2" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 7.4.5.5.b.1"><a tabindex="-1" href="#exo-arbreVsArborescence3-3-3" title="Copier le titre et le lien permanent pour Solution 7.4.5.5.b.1" aria-label="Copier le titre et le lien permanent pour Solution 7.4.5.5.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Tâche 7.4.5.5.b"><a tabindex="-1" href="#exo-arbreVsArborescence3-3" title="Copier le titre et le lien permanent pour Tâche 7.4.5.5.b" aria-label="Copier le titre et le lien permanent pour Tâche 7.4.5.5.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercice 7.4.5.5"><a tabindex="-1" href="#exo-arbreVsArborescence3" title="Copier le titre et le lien permanent pour Exercice 7.4.5.5" aria-label="Copier le titre et le lien permanent pour Exercice 7.4.5.5">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="exo-arbreVsArborescence5"><h4 class="heading"><span class="codenumber">6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
+<div class="introduction" id="exo-arbreVsArborescence5-1">
+<div class="para" id="exo-arbreVsArborescence5-1-1">On s’intéresse aux arbres et aux arborescences à <span class="process-math">\(5\)</span> sommets.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence5-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="exo-arbreVsArborescence5-2"><h5 class="heading"><span class="codenumber">(a)</span></h5>
+<div class="para" id="exo-arbreVsArborescence5-2-1-1">Déterminer le nombre d’arbres différents à <span class="process-math">\(5\)</span> sommets.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence5-2-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="exo-arbreVsArborescence5-2-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Réponse</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="exo-arbreVsArborescence5-2-2-1">Il y a seulement <span class="process-math">\(3\)</span> arbre à <span class="process-math">\(5\)</span> sommets<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence5-2-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Réponse 7.4.5.6.a.1"><a tabindex="-1" href="#exo-arbreVsArborescence5-2-2" title="Copier le titre et le lien permanent pour Réponse 7.4.5.6.a.1" aria-label="Copier le titre et le lien permanent pour Réponse 7.4.5.6.a.1">🔗</a></div>
+</div></details>
+<details id="exo-arbreVsArborescence5-2-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="exo-arbreVsArborescence5-2-3-1">Les arbres à <span class="process-math">\(5\)</span> sommets sont présentés ci-dessous:<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence5-2-3-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="para" id="exo-arbreVsArborescence5-2-3-2">
+<div id="exo-arbreVsArborescence5-2-3-2-1" class="ptx-sagecell sagecell-sage"><script type="text/x-sage">T1=Graph([(0, 1), (1, 2),(2,3),(3,4)])
+T2=Graph([(0, 1), (0, 2),(0,3),(0,4)])
+T3=Graph([(0, 1), (1, 2),(1,3),(2,4)])
+T1.show(layout='tree',save_pos=True,title="T1")
+T2.show(layout='tree',save_pos=True,title="T2")
+T3.show(layout='tree',save_pos=True,title="T3")
+</script></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence5-2-3-2" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 7.4.5.6.a.1"><a tabindex="-1" href="#exo-arbreVsArborescence5-2-3" title="Copier le titre et le lien permanent pour Solution 7.4.5.6.a.1" aria-label="Copier le titre et le lien permanent pour Solution 7.4.5.6.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Tâche 7.4.5.6.a"><a tabindex="-1" href="#exo-arbreVsArborescence5-2" title="Copier le titre et le lien permanent pour Tâche 7.4.5.6.a" aria-label="Copier le titre et le lien permanent pour Tâche 7.4.5.6.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="exo-arbreVsArborescence5-3"><h5 class="heading"><span class="codenumber">(b)</span></h5>
+<div class="para" id="exo-arbreVsArborescence5-3-1-1">Déterminer le nombre d’arborescences différents à <span class="process-math">\(5\)</span> sommets.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence5-3-1-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="exo-arbreVsArborescence5-3-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Réponse</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="exo-arbreVsArborescence5-3-2-1">Il y a <span class="process-math">\(9\)</span> arborescences à <span class="process-math">\(5\)</span> sommets.<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence5-3-2-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Réponse 7.4.5.6.b.1"><a tabindex="-1" href="#exo-arbreVsArborescence5-3-2" title="Copier le titre et le lien permanent pour Réponse 7.4.5.6.b.1" aria-label="Copier le titre et le lien permanent pour Réponse 7.4.5.6.b.1">🔗</a></div>
+</div></details>
+<details id="exo-arbreVsArborescence5-3-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="exo-arbreVsArborescence5-3-3-1">Les arborescences à <span class="process-math">\(5\)</span> sommets sont obtenus en choississant différentes racines pour chaque arbre à <span class="process-math">\(5\)</span> sommets. Ils sont présentés ci-dessous:<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence5-3-3-1" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="para" id="exo-arbreVsArborescence5-3-3-2">
+<div id="exo-arbreVsArborescence5-3-3-2-1" class="ptx-sagecell sagecell-sage"><script type="text/x-sage">T1=Graph([(0, 1), (1, 2),(2,3),(3,4)])
+T2=Graph([(0, 1), (0, 2),(0,3),(0,4)])
+T3=Graph([(0, 1), (1, 2),(1,3),(3,4)])
+T1.show(layout='tree',tree_root=0,save_pos=True,title="TR1")
+T1.show(layout='tree',tree_root=1,save_pos=True,title="TR2")
+T1.show(layout='tree',tree_root=2,save_pos=True,title="TR3")
+T2.show(layout='tree',tree_root=0,save_pos=True,title="TR4")
+T2.show(layout='tree',tree_root=1,save_pos=True,title="TR5")
+T3.show(layout='tree',tree_root=0,save_pos=True,title="TR6")
+T3.show(layout='tree',tree_root=1,save_pos=True,title="TR7")
+T3.show(layout='tree',tree_root=3,save_pos=True,title="TR8")
+T3.show(layout='tree',tree_root=4,save_pos=True,title="TR9")
+</script></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphe"><a tabindex="-1" href="#exo-arbreVsArborescence5-3-3-2" title="Copier le titre et le lien permanent pour Paragraphe" aria-label="Copier le titre et le lien permanent pour Paragraphe">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 7.4.5.6.b.1"><a tabindex="-1" href="#exo-arbreVsArborescence5-3-3" title="Copier le titre et le lien permanent pour Solution 7.4.5.6.b.1" aria-label="Copier le titre et le lien permanent pour Solution 7.4.5.6.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Tâche 7.4.5.6.b"><a tabindex="-1" href="#exo-arbreVsArborescence5-3" title="Copier le titre et le lien permanent pour Tâche 7.4.5.6.b" aria-label="Copier le titre et le lien permanent pour Tâche 7.4.5.6.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercice 7.4.5.6"><a tabindex="-1" href="#exo-arbreVsArborescence5" title="Copier le titre et le lien permanent pour Exercice 7.4.5.6" aria-label="Copier le titre et le lien permanent pour Exercice 7.4.5.6">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Sous-exercices: À faire en classe"><a tabindex="-1" href="#exo-arbre-2" title="Copier le titre et le lien permanent pour Sous-exercices: À faire en classe" aria-label="Copier le titre et le lien permanent pour Sous-exercices: À faire en classe">🔗</a></div>
+</article>
+<article class="subexercises" id="exo-arbre-3"><h3 class="heading"><span class="title">Exercices supplémentaires</span></h3>
+<div class="autopermalink" aria-hidden="true" data-description="Sous-exercices: Exercices supplémentaires"><a tabindex="-1" href="#exo-arbre-3" title="Copier le titre et le lien permanent pour Sous-exercices: Exercices supplémentaires" aria-label="Copier le titre et le lien permanent pour Sous-exercices: Exercices supplémentaires">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercices 7.4.5: Exercices"><a tabindex="-1" href="#exo-arbre" title="Copier le titre et le lien permanent pour Exercices 7.4.5: Exercices" aria-label="Copier le titre et le lien permanent pour Exercices 7.4.5: Exercices">🔗</a></div>
 </section><div class="autopermalink" aria-hidden="true" data-description="Section 7.4: Arbre et arborescence"><a tabindex="-1" href="#sec-arbre" title="Copier le titre et le lien permanent pour Section 7.4: Arbre et arborescence" aria-label="Copier le titre et le lien permanent pour Section 7.4: Arbre et arborescence">🔗</a></div>
 </section>
 </div>
